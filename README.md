@@ -7,6 +7,8 @@
 
 # Skellige
 
+[![npm](https://img.shields.io/npm/v/skellige)](https://www.npmjs.com/package/skellige)
+
 Skellige adds up to three extra Live Activities to an iPhone Simulator, so you can test how your app's Live Activity behaves when other apps compete for the Dynamic Island. Each extra Live Activity comes from a small helper app that Skellige builds and installs for you.
 
 ```sh
@@ -80,7 +82,7 @@ These tests need a booted iPhone Simulator on iOS 17 or newer, and the Simulator
 
 `Sources/` holds the host CLI. `ios/Competitor.xcodeproj` builds the three helper apps, and `ios/ShortcutDriver.xcodeproj` holds the Shortcuts UI driver. [The execution plan](docs/execution-plan.md) records the stack, the tested paths, and the release work that remains.
 
-The npm package ships the Swift and Xcode sources with `bin/skellige.js`, a Node launcher that runs `swift run`. To list what a release ships, run `npm pack --dry-run`.
+The [npm package](https://www.npmjs.com/package/skellige) ships the Swift and Xcode sources with `bin/skellige.js`, a Node launcher that runs `swift run`. To list what a release ships, run `npm pack --dry-run`.
 
 ## Easter eggs
 
